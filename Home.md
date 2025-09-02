@@ -1,6 +1,8 @@
 # What is Medic System?
 This plugin makes Minecraft similar to the GTA Medic system and you can use these options in SMP, Survival, RolePlay and other game modes. Of course, the capabilities of this plugin are even more than GTA servers.
 
+# **ShowCase:**
+
 <img width="1024" height="1536" alt="Medic-system-banner" src="https://github.com/user-attachments/assets/13099f36-6c1f-4e10-bb84-f538d45cda93" />
 
 ![when down](https://github.com/user-attachments/assets/727733e8-66bd-41f1-b17a-761709ce54ff)
