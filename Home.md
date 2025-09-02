@@ -7,3 +7,4 @@ This plugin makes Minecraft similar to the GTA Medic system and you can use thes
 
 ![when down](https://github.com/user-attachments/assets/727733e8-66bd-41f1-b17a-761709ce54ff)
 
+<img width="1215" height="957" alt="reviving" src="https://github.com/user-attachments/assets/51f878a3-0816-44ba-96e6-cccd9afefd1c" />
