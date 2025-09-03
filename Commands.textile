@@ -1,21 +1,21 @@
 /suicide
-no-permission
+perm: no-permission
 Description: commit suicide
 
 ***
 
 /reviveall
-Medic-System.reviveall
+perm: Medic-System.reviveall
 Description: revive all down players
 
 ***
 
 /revive (player)
-Medic-System.revive
+perm: Medic-System.revive
 Description: revive player
 
 ***
 
 /medic-system-reload
-MedicSystem.reload
+perm: MedicSystem.reload
 Description: reload config.yml
