@@ -13,7 +13,7 @@ This plugin makes Minecraft similar to the GTA Medic system and you can use thes
 <img width="1215" height="957" alt="reviving" src="https://github.com/user-attachments/assets/51f878a3-0816-44ba-96e6-cccd9afefd1c" />
 
 
-## Time You down
+## Time You down:
 
 <img width="1223" height="933" alt="medic-system-showcase" src="https://github.com/user-attachments/assets/c15f2bb0-7b48-44bd-b88c-6fc52beaa096" />
 
