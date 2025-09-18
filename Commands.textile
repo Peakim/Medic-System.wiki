@@ -19,3 +19,16 @@ Description: revive player
 /medic-system-reload
 perm: MedicSystem.reload
 Description: reload config.yml
+
+***
+
+/give-md (ItemType) (player)
+perm: Medic-System.admin
+Description: give medic Item
+
+Available ItemType:
+- pill
+perm: Medic-system.use.pill
+Example: /give-md pill Peakimo
+
+***
