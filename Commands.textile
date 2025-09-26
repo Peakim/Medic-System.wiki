@@ -32,3 +32,6 @@ perm: Medic-system.use.pill
 Example: /give-md pill Peakimo
 
 ***
+/treatment-md (player)
+perm: Medic-System.treatment
+Description: Treating a broken leg
